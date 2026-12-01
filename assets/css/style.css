@@ -381,3 +381,5 @@ h1,h2,h3,h4{margin:0;line-height:1.15}
 [dir=rtl] #cP,[dir=rtl] #qPhone{direction:ltr;text-align:right}
 @media (max-width:900px){[dir=rtl] .feat:nth-child(3){border-right:0}}
 @media (max-width:640px){[dir=rtl] .allcats{padding-left:12px}[dir=rtl] .side{left:0;right:0;transform:translateY(102%)}[dir=rtl] .side.is-open{transform:none}}
+[dir=rtl] .callus b,[dir=rtl] .ft-c p,[dir=rtl] .pc-b small{unicode-bidi:plaintext}
+[dir=rtl] .callus b{direction:ltr;text-align:right}
