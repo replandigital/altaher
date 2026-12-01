@@ -347,3 +347,37 @@ h1,h2,h3,h4{margin:0;line-height:1.15}
 .links a{flex:none}
 .ft-in a.logo{display:flex}
 @media (max-width:640px){.links{flex:1;gap:0}.links a{padding:13px 10px;font-size:12.5px}.allcats{flex:none}.pd-act .btn{font-size:13px;padding:0 12px}}
+
+/* language switch + RTL */
+.langbtn{font-weight:600;font-size:12.5px;padding:3px 10px;border:1px solid rgba(255,255,255,.35);border-radius:14px;font-family:"Cairo","Poppins",sans-serif}
+.langbtn:hover{background:rgba(255,255,255,.12)}
+[dir=rtl] body{font-family:"Cairo","Poppins",system-ui,sans-serif}
+[dir=rtl] .slide h1,[dir=rtl] .slide .h1{font-family:"Cairo","Poppins",sans-serif;font-weight:800;line-height:1.2}
+[dir=rtl] .scrawl{font-family:"Cairo",sans-serif;font-weight:700;font-size:clamp(22px,2.2vw,30px);transform:rotate(-4deg);left:auto;right:8%}
+[dir=rtl] use[href="#i-arrow"],[dir=rtl] use[href="#i-left"],[dir=rtl] use[href="#i-right"]{transform:scaleX(-1);transform-origin:center}
+[dir=rtl] .ic:has(use[href="#i-arrow"]),[dir=rtl] .ic:has(use[href="#i-left"]),[dir=rtl] .ic:has(use[href="#i-right"]){transform:scaleX(-1)}
+[dir=rtl] use[href="#i-arrow"],[dir=rtl] use[href="#i-left"],[dir=rtl] use[href="#i-right"]{transform:none}
+[dir=rtl] .lnk:hover .ic{transform:scaleX(-1) translateX(3px)}
+[dir=rtl] .slide{background-position:center}
+[dir=rtl] .slide-in{padding-left:0;padding-right:clamp(20px,5vw,70px)}
+[dir=rtl] .hero-tag{right:auto;left:max(3.5vw,16px);text-align:left}
+[dir=rtl] .hero-tag i{margin:10px auto 0 0}
+[dir=rtl] .harr.l{left:auto;right:8px}[dir=rtl] .harr.r{right:auto;left:8px}
+[dir=rtl] .allcats{padding-right:0;padding-left:24px;border-right:0;border-left:1px solid rgba(255,255,255,.15)}
+[dir=rtl] .catmenu{left:auto;right:max(3.5vw,16px)}
+[dir=rtl] .catmenu button,[dir=rtl] .ft-in a,[dir=rtl] .ft-in button,[dir=rtl] .ord,[dir=rtl] .cartbar span:nth-child(2){text-align:right}
+[dir=rtl] .hacts{margin-left:0;margin-right:auto}
+[dir=rtl] .badge{right:auto;left:8px}
+[dir=rtl] .feat+.feat{border-left:0;border-right:1px solid var(--line)}
+[dir=rtl] .off{left:auto;right:8px}[dir=rtl] .wbtn:not(.big){right:auto;left:8px}
+[dir=rtl] .px{right:auto;left:12px}
+[dir=rtl] .side{right:auto;left:0;transform:translateX(-102%)}[dir=rtl] .side.is-open{transform:none}
+[dir=rtl] .totop{right:auto;left:18px}
+[dir=rtl] .vid{text-align:right}[dir=rtl] .vid b{left:auto;right:14px}[dir=rtl] .vid small{right:auto;left:14px}
+[dir=rtl] .cartbar b{padding-right:0;padding-left:8px}
+[dir=rtl] .promo{padding:4px 12px 4px 4px}
+[dir=rtl] .pc-b small{letter-spacing:0}
+[dir=rtl] .hsearch input,[dir=rtl] .quote input,[dir=rtl] .quote textarea{text-align:right}
+[dir=rtl] #cP,[dir=rtl] #qPhone{direction:ltr;text-align:right}
+@media (max-width:900px){[dir=rtl] .feat:nth-child(3){border-right:0}}
+@media (max-width:640px){[dir=rtl] .allcats{padding-left:12px}[dir=rtl] .side{left:0;right:0;transform:translateY(102%)}[dir=rtl] .side.is-open{transform:none}}
