@@ -144,4 +144,5 @@ document.addEventListener('click', e => {
 });
 window.AT_tr = s => lang === 'ar' ? tr(s) : s;
 apply();
+document.documentElement.classList.add('ready');
 })();
