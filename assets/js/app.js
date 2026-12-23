@@ -3,7 +3,7 @@
 const D = window.AT;
 const $ = (s, r = document) => r.querySelector(s);
 const $$ = (s, r = document) => [...r.querySelectorAll(s)];
-const IMG = (id, w = 600) => `https://images.unsplash.com/photo-${id}?auto=format&fit=crop&w=${w}&q=80`;
+const IMG = (id, w = 600) => { const m = innerWidth <= 640; return `https://images.unsplash.com/photo-${id}?auto=format&fit=crop&w=${m ? Math.min(w, 800) : Math.min(w, 1600)}&q=${m ? 60 : 75}`; };
 const egp = n => 'EGP ' + Math.round(n).toLocaleString('en-US');
 const esc = s => String(s).replace(/[&<>"']/g, c => ({'&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;'}[c]));
 const byId = id => D.items.find(i => i.id === id);
@@ -20,7 +20,7 @@ let orders = store.get('orders', []);
 let filter = 'all', query = '', sortBy = 'pop';
 
 const hydrate = (root = document) => {
-  $$('[data-img]', root).forEach(el => el.style.backgroundImage = `linear-gradient(90deg,rgba(6,24,60,.92) 0%,rgba(6,24,60,.6) 42%,rgba(6,24,60,.08) 100%),url(${IMG(el.dataset.img, 2000)})`);
+  $$('[data-img]', root).forEach(el => { const paint = () => { el.style.backgroundImage = `linear-gradient(90deg,rgba(6,24,60,.92) 0%,rgba(6,24,60,.6) 42%,rgba(6,24,60,.08) 100%),url(${IMG(el.dataset.img, 2000)})`; }; if (!el.classList.contains('slide') || el.classList.contains('is-on')) paint(); else addEventListener('load', () => setTimeout(paint, 1500)); });
   $$('[data-bg]', root).forEach(el => el.style.setProperty('--bg', `url(${IMG(el.dataset.bg, 1400)})`));
   $$('img[data-src]', root).forEach(im => { im.src = IMG(im.dataset.src, +im.dataset.w || 700); im.loading = 'lazy'; im.removeAttribute('data-src'); });
 };
