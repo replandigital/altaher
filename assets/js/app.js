@@ -220,11 +220,14 @@ const closeCats = () => { $('#catMenu').classList.remove('is-open'); $('#allCats
 $('#allCatsBtn').onclick = e => { e.stopPropagation(); const o = $('#catMenu').classList.toggle('is-open'); $('#allCatsBtn').setAttribute('aria-expanded', o); };
 document.addEventListener('click', e => { if (!e.target.closest('#catMenu,#allCatsBtn')) closeCats(); });
 
-/* ---------- hero slider ---------- */
-const slides = $$('.slide'); let cur = 0, timer;
-$('#hDots').innerHTML = slides.map((_, i) => `<button aria-label="Slide ${i + 1}"></button>`).join('');
-const go = i => { cur = (i + slides.length) % slides.length; slides.forEach((s, k) => s.classList.toggle('is-on', k === cur)); $$('#hDots button').forEach((d, k) => d.classList.toggle('is-on', k === cur)); clearInterval(timer); if (!matchMedia('(prefers-reduced-motion: reduce)').matches) timer = setInterval(() => go(cur + 1), 7000); };
-$('#hPrev').onclick = () => go(cur - 1); $('#hNext').onclick = () => go(cur + 1); $$('#hDots button').forEach((d, i) => d.onclick = () => go(i)); go(0);
+/* ---------- paint calculator: 1 litre covers about 10 m² per coat ---------- */
+{
+  let coats = 2; const a = $('#cArea');
+  const calc = () => { const l = Math.ceil(a.value * coats / 10); $('#cA').textContent = a.value; $('#cL').textContent = l; $('#cB').textContent = Math.ceil(l / 18); a.style.setProperty('--p', (a.value - a.min) / (a.max - a.min) * 100 + '%'); };
+  a.oninput = calc;
+  $$('[data-coat]').forEach(b => b.onclick = () => { coats = +b.dataset.coat; $$('[data-coat]').forEach(x => { x.classList.toggle('is-on', x === b); x.setAttribute('aria-pressed', x === b); }); calc(); });
+  calc();
+}
 
 /* ---------- quote form (demo) ---------- */
 $('#qForm').onsubmit = e => {

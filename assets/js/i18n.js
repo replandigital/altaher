@@ -10,6 +10,8 @@ const AR = {
   'Home': 'الرئيسية', 'Products': 'المنتجات', 'Brands': 'الماركات', 'Services': 'الخدمات', 'Projects': 'المشروعات', 'About Us': 'من نحن', 'Contact Us': 'تواصل معنا',
   'Search products': 'ابحث في المنتجات', 'Search': 'بحث',
   /* hero */
+  'Build today a better tomorrow': 'ابنِ اليوم لغدٍ أفضل', 'Paints, cement, steel and tools from trusted brands, delivered to your site.': 'دهانات وأسمنت وحديد وعدد من ماركات موثوقة، بتوصل لحد موقعك.',
+  'How much paint do you need?': 'محتاج دهان قد إيه؟', 'Wall area': 'مساحة الحوائط', 'm²': 'م²', 'Coats': 'عدد الأوجه', '1 coat': 'وش واحد', '2 coats': 'وشين', '3 coats': '3 أوجه', 'litres': 'لتر', 'buckets of 18L': 'بستلة 18 لتر',
   'Premium Building Materials': 'مواد بناء عالية الجودة', 'Build Today': 'ابنِ اليوم', 'A Better': 'لغدٍ', 'Tomorrow': 'أفضل',
   'High-quality paints, construction materials and industrial supplies from trusted global brands.': 'دهانات ومواد بناء ومستلزمات صناعية عالية الجودة من أشهر الماركات العالمية.',
   'Shop Paints': 'تسوق الدهانات', 'Project Supply': 'توريد المشروعات', 'Everything Your': 'كل اللي', 'Site Needs,': 'يحتاجه موقعك،', 'Delivered': 'لحد عندك',
