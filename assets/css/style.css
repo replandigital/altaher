@@ -409,3 +409,8 @@ h1,h2,h3,h4{margin:0;line-height:1.15}
 .catgrid{grid-template-columns:repeat(5,1fr)}.catc{border:0;border-radius:18px;background:var(--sky)}
 @media (max-width:980px){.bento{grid-template-rows:none}.bt-main,.bt-calc{grid-column:1/-1;grid-row:auto}.bt-main{min-height:420px}.bt-s,.bt-s:last-child{grid-column:span 6;min-height:140px}}
 @media (max-width:640px){.bento{gap:10px;padding-top:12px}.bt{border-radius:18px}.bt-main{min-height:380px}.bt-calc{padding:20px 18px}.bt-calc h2{font-size:20px}.cr b{font-size:26px}.chipsrow{display:grid;grid-template-columns:1fr 1fr}.catgrid{grid-template-columns:1fr 1fr}}
+
+/* Arabic first: logo on the right, heavier headline */
+[dir=rtl] .bt-main h1{font-family:"Cairo",sans-serif;font-weight:900;letter-spacing:0;line-height:1.12;font-size:clamp(46px,5.4vw,76px);max-width:9ch}
+[dir=rtl] .bt-calc h2{letter-spacing:0;font-weight:800}
+@media (max-width:640px){.bt-main{min-height:520px}[dir=rtl] .bt-main h1{font-size:62px}.bt-main > div{padding:24px 20px}.bt-main h1{font-size:46px}.bt-main .btn{height:52px;padding-inline:26px}}

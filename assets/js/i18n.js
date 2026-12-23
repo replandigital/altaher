@@ -108,8 +108,8 @@ function tr(s) {
 /* uppercase category labels on cards come from CSS, so match case-insensitively for them */
 const UP = {}; Object.keys(AR).forEach(k => UP[k.toUpperCase()] = AR[k]);
 
-let lang = 'en';
-try { lang = localStorage.getItem('at_lang') || 'en'; } catch (e) {}
+let lang = 'ar';
+try { lang = localStorage.getItem('at_lang') || 'ar'; } catch (e) {}
 const ORIG = new WeakMap(), ATTR = ['placeholder', 'aria-label', 'title'];
 const doNode = n => {
   if (n.nodeType === 3) {
