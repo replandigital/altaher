@@ -182,7 +182,7 @@ h1,h2,h3,h4{margin:0;line-height:1.15}
 /* brands */
 .shead .center{flex:1}
 .brands{display:grid;grid-template-columns:repeat(8,1fr);gap:12px}
-.brand{height:64px;border:1px solid var(--line);border-radius:var(--r);font:800 16px/1 "Poppins";color:#7a849a;letter-spacing:.3px;transition:color .2s,border-color .2s,transform .2s}
+.brand{height:64px;border:1px solid var(--line);border-radius:var(--r);font:800 16px/1 "Poppins";color:#5f6980;letter-spacing:.3px;transition:color .2s,border-color .2s,transform .2s}
 .brand:hover{color:var(--navy);border-color:var(--blue);transform:translateY(-3px)}
 
 /* stories */
@@ -383,3 +383,6 @@ h1,h2,h3,h4{margin:0;line-height:1.15}
 @media (max-width:640px){[dir=rtl] .allcats{padding-left:12px}[dir=rtl] .side{left:0;right:0;transform:translateY(102%)}[dir=rtl] .side.is-open{transform:none}}
 [dir=rtl] .callus b,[dir=rtl] .ft-c p,[dir=rtl] .pc-b small{unicode-bidi:plaintext}
 [dir=rtl] .callus b{direction:ltr;text-align:right}
+
+/* readable text contrast */
+.price s{color:#667085}
